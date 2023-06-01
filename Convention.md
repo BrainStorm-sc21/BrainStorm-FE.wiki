@@ -30,7 +30,39 @@
 <h3>3. 하나의 task 단위로 commit 작성을 권장</h3>
 <h3>4. 제목은 영문 기준 50자 이내로 할 것</h3>
 <h3>5. 자신의 코드가 직관적으로 바로 파악할 수 있다고 생각하지 말자</h3>
-<h3>6. 여러가지 항목이 있다면 글머리 기호를 통해 가독성 높이기</h3>
+<h3>6. 여러가지 항목이 있다면 글머리 기호를 통해 가독성 높이기</h3>    
+<br/>
+
+---
+
+<br/>
+<h1>🖤 Code convention</h1>
+
+<h3>1. Class, Enum, Typedef, Type name은 UpperCamelCase로 작성합니다.</h3>
+<h3>2. 변수, 상수, 매개변수 name은 LowCamelCase로 작성합니다.</h3>
+<h3>3. library prefix 는 lowercase_with_underscores 로 작성합니다.</h3>
+<h3>4. 위젯은 화면 단위로 나누어 구현합니다.</h3>
+<h3>5. 가독성을 위해 한 줄에 하나의 문장만 작성합니다. </h3>
+<h3>6. 주석은 설명하려는 구문에 맞춰 들여쓰기 합니다. </h3>
+
+```dart
+//function에 관한 주석
+void function(){
+    //statement에 관한 주석
+    statements
+}
+```
+<h3>7. 콤마 다음에 값이 올 경우 공백을 추가하여 가독성을 높입니다.</h3>
+
+```dart
+List<int> arr = [1,2,3,4];  //Bad
+List<int> arr = [1, 2, 3, 4]; //Good
+}
+```
 <!--EndFragment-->
 </body>
 </html>
+<!--EndFragment-->
+</body>
+</html>
+
